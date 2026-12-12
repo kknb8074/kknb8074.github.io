@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /xz/
+
+Sitemap: https://xn--yetq07a.top/sitemap.xml
